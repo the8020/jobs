@@ -2,3 +2,8 @@ schema = 1
 description = "Scan applicable schedules and run queued jobs"
 entrypoint = "program.ts"
 discoverable = false
+
+[scaling]
+concurrency_per_worker = 1
+maximum_workers = 1
+worker_keep_alive = "90s"
